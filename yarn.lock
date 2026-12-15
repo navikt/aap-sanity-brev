@@ -4475,9 +4475,9 @@ __metadata:
   resolution: "@navikt/aap-breveditor@workspace:packages/aap-breveditor"
   dependencies:
     "@navikt/aap-brev-typescript-types": "npm:^0.0.627"
-    "@navikt/aksel-icons": "npm:^8.18.0"
-    "@navikt/ds-css": "npm:^8.18.0"
-    "@navikt/ds-react": "npm:^8.18.0"
+    "@navikt/aksel-icons": "npm:^8.24.0"
+    "@navikt/ds-css": "npm:^8.24.0"
+    "@navikt/ds-react": "npm:^8.24.0"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.9.1"
     "@testing-library/react": "npm:^16.3.3"
@@ -4512,42 +4512,42 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@navikt/aksel-icons@npm:^8.18.0":
-  version: 8.18.0
-  resolution: "@navikt/aksel-icons@npm:8.18.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Faksel-icons%2F8.18.0%2Ffcb261e25fc2aea91307c75b7429a27a0f5eaef9"
-  checksum: 10c0/3799f55126f1c9383051c4385ccc805c7c97e6b17232629be4436236495ada0850357a699653efbc248f86ba8083a1ea7ae0a8b405ff89680bd702e4988c2a6b
+"@navikt/aksel-icons@npm:^8.24.0":
+  version: 8.24.0
+  resolution: "@navikt/aksel-icons@npm:8.24.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Faksel-icons%2F8.24.0%2F428b0c6f7dd71d6014b3152ce86d389b88a912be"
+  checksum: 10c0/c6ce9cf11b7b03afe26bcb97acd1b9e4e6934e4d96659ec5dbaa271a2310f5dcd74a145efe635060c5041addd30dd5a8f9b71753e2f62038ca97839ddc75362f
   languageName: node
   linkType: hard
 
-"@navikt/ds-css@npm:^8.18.0":
-  version: 8.18.0
-  resolution: "@navikt/ds-css@npm:8.18.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Fds-css%2F8.18.0%2F6df9818e932eda17b0ba4ee2c3745279ae60d7c3"
-  checksum: 10c0/75cb6e264cc1f8399a6b57f5bf1050a72e9802b8f787f7abf7a7e71674ff997885590a68d319624c82695c9d2e142691b3376566d32b7acc454979c41ff08cc6
+"@navikt/ds-css@npm:^8.24.0":
+  version: 8.24.0
+  resolution: "@navikt/ds-css@npm:8.24.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Fds-css%2F8.24.0%2Fcf2dd5efd2a710d99e55b9796e81f881661ed5e7"
+  checksum: 10c0/f7bfa248ce69f2c47c779ab8eb7788b645816cd0b6ffc3c362d2c6f7ce5459e89e8135dd6c0c63e6072095d5763e18df77bffe3828278b72e20da84d18d9abb6
   languageName: node
   linkType: hard
 
-"@navikt/ds-react@npm:^8.18.0":
-  version: 8.18.0
-  resolution: "@navikt/ds-react@npm:8.18.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Fds-react%2F8.18.0%2F9ba39995afc34dcd8742f27bfb17ece53240f021"
+"@navikt/ds-react@npm:^8.24.0":
+  version: 8.24.0
+  resolution: "@navikt/ds-react@npm:8.24.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Fds-react%2F8.24.0%2Fab253d5e8c337ed7eb30a24a66339204b15dc825"
   dependencies:
     "@floating-ui/react": "npm:0.27.20"
     "@floating-ui/react-dom": "npm:^2.1.9"
-    "@navikt/aksel-icons": "npm:^8.18.0"
-    "@navikt/ds-tokens": "npm:^8.18.0"
+    "@navikt/aksel-icons": "npm:^8.24.0"
+    "@navikt/ds-tokens": "npm:^8.24.0"
     date-fns: "npm:^4.0.0"
-    react-day-picker: "npm:10.0.1"
+    react-day-picker: "npm:10.0.2"
   peerDependencies:
     "@types/react": ^17.0.30 || ^18 || ^19
     react: ^17 || ^18 || ^19
     react-dom: ^17 || ^18 || ^19
-  checksum: 10c0/51f5e506d764971f26c851aa01188d6e48dd72a59a5ce4f2954990978c79014fcbdf214e59ba60975699252306399f7ebdb63a875aa8afa331f5a235c095d09f
+  checksum: 10c0/a6922702b733549ec1e3460edb5ffe74a0253e4eeb2a4412ab7fbe54e2c160860b185d28d152fa29582d03a68d23502b343998d71cee19da93d4628164408fd3
   languageName: node
   linkType: hard
 
-"@navikt/ds-tokens@npm:^8.18.0":
-  version: 8.18.0
-  resolution: "@navikt/ds-tokens@npm:8.18.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Fds-tokens%2F8.18.0%2Fae4c9a33ed7b61d9981a723dcba0a51a6a2a35f4"
-  checksum: 10c0/d669182b9b1e2c26164fe0cf14aecc3083e7dc5501861223f232a47cfbdd2e83ba9c95be1bb6402612afeb3e09caa20b6ac1cd000272f0597f4c2a37a62abdc4
+"@navikt/ds-tokens@npm:^8.24.0":
+  version: 8.24.0
+  resolution: "@navikt/ds-tokens@npm:8.24.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40navikt%2Fds-tokens%2F8.24.0%2Fd4575dcb12694992fce622d5a53dbb60171be03c"
+  checksum: 10c0/5b637147bc2ef38d2915b19c4ee061cf6d4553465d2ae38c756175fdeb8cc963e20f298b0a14e12aa6ea5c1df8c5db7451243afb3b2162bc32a59c91cdc212ba
   languageName: node
   linkType: hard
 
@@ -7855,9 +7855,9 @@ __metadata:
     "@changesets/cli": "npm:^2.31.1"
     "@navikt/aap-brev-typescript-types": "npm:^0.0.627"
     "@navikt/aap-felles-prettier": "npm:^5.10.0"
-    "@navikt/aksel-icons": "npm:^8.18.0"
-    "@navikt/ds-css": "npm:^8.18.0"
-    "@navikt/ds-react": "npm:^8.18.0"
+    "@navikt/aksel-icons": "npm:^8.24.0"
+    "@navikt/ds-css": "npm:^8.24.0"
+    "@navikt/ds-react": "npm:^8.24.0"
     "@portabletext/editor": "npm:^1.58.1"
     "@sanity/cli": "npm:5.14.1"
     "@sanity/document-internationalization": "npm:5.1.3"
@@ -15897,9 +15897,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-day-picker@npm:10.0.1":
-  version: 10.0.1
-  resolution: "react-day-picker@npm:10.0.1"
+"react-day-picker@npm:10.0.2":
+  version: 10.0.2
+  resolution: "react-day-picker@npm:10.0.2"
   dependencies:
     "@date-fns/tz": "npm:^1.4.1"
     date-fns: "npm:^4.1.0"
@@ -15909,7 +15909,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/2ca2690f5e8c22b0fd24079b68959110ec199ec7d5ac74f26cfe6dad3cadf7d781458a9a654673dd47009e4fbb8548711ec0ae048e41dd3cf1d4ede16dadad55
+  checksum: 10c0/3baa75fa21625357656b15425384b21729796c0ae5b2e638d4e7a08f01c3d31db051a1fb21da784f87862ce917383fddfe713164718b3899cc7b47314e46f4ec
   languageName: node
   linkType: hard
 
