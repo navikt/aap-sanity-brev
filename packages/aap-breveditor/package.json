@@ -28,8 +28,8 @@
         "@navikt/aksel-icons": "^8.18.0",
         "@navikt/ds-css": "^8.18.0",
         "@navikt/ds-react": "^8.18.0",
-        "react": "^19.3.0",
-        "react-dom": "^19.3.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
         "uuid": "^14.0.2"
     },
     "devDependencies": {
@@ -38,8 +38,8 @@
         "@testing-library/jest-dom": "^6.9.1",
         "@testing-library/react": "^16.3.3",
         "@testing-library/user-event": "^14.6.7",
-        "@types/react": "^19.2.17",
-        "@types/react-dom": "^19.2.3",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^5.2.0",
         "jsdom": "^29.1.1",
         "typescript": "^5.9.3",
