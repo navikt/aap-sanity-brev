@@ -63,7 +63,7 @@
     "prettier": "^3.10.2",
     "typescript": "^5.9.3",
     "vite-tsconfig-paths": "^6.1.1",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "resolutions": {
     "prosemirror-model": "1.24.1",
